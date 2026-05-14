@@ -1,0 +1,85 @@
+# Infinity Polygraph — Generative Engine Optimization Map
+
+> A professional polygraph testing services business offering lie detection and truth verification services. The business operates in a specialized, trust-sensitive field that requires conveying credibility, professionalism, and confidentiality to potential clients.
+
+---
+
+## Pages
+
+### בית
+https://infinity-polygraph-2ccb67c9.zappy5.app
+בדיקות פוליגרף מקצועיות ואמינות עם תוצאות מדויקות. Infinity Polygraph מציעה שירות חסוי, מהיר ומוסמך לאנשים פרטיים ועסקים. קבע תור היום וגלה את האמת!
+
+### שירותים
+https://infinity-polygraph-2ccb67c9.zappy5.app/services
+ממחלוקות אישיות ועד בדיקת פוליגרף לעסקים — אנו מציעים מגוון שירותים מקצועיים מותאמים לכל צורך. בדיקות חסויות, מדויקות ומוסמכות. גלה את כל הפתרונות שלנו!
+
+### אודות
+https://infinity-polygraph-2ccb67c9.zappy5.app/about
+הכירו את הצוות המוסמך מאחורי Infinity Polygraph — שנים של ניסיון בבדיקת פוליגרף מקצועית, מחויבות לסודיות מלאה ולתוצאות אמינות. אנחנו כאן כי האמת חשובה.
+
+### צור קשר
+https://infinity-polygraph-2ccb67c9.zappy5.app/contact
+רוצה לתאם בדיקת פוליגרף? צור קשר עם Infinity Polygraph עכשיו לייעוץ חסוי ומקצועי ללא עלות. נענה במהירות ונתאים את הפתרון הנכון לצרכיך. אל תחכה — פנה אלינו היום!
+
+## Legal & Policy
+
+### Privacy Policy
+https://infinity-polygraph-2ccb67c9.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://infinity-polygraph-2ccb67c9.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://infinity-polygraph-2ccb67c9.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://infinity-polygraph-2ccb67c9.zappy5.app/contact
+- Endpoint: https://infinity-polygraph-2ccb67c9.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel)
+  - `subject` (text)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Infinity Polygraph
+A professional polygraph testing services business offering lie detection and truth verification services. The business operates in a specialized, trust-sensitive field that requires conveying credibility, professionalism, and confidentiality to potential clients.
+
+## Services/Products
+- בדיקות פוליגרף
+
+## Target Audience
+- לקוחות עסקיים
+- עורכי דין וחוקרים פרטיים
+- גופים ממשלתיים
+- חברות ביטוח
+- מנהלי משאבי אנוש
+- לקוחות פרטיים
+
+## Industry
+שירותים מקצועיים / בטחון ובדיקות
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://infinity-polygraph-2ccb67c9.zappy5.app/sitemap.xml
+- Robots: https://infinity-polygraph-2ccb67c9.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://infinity-polygraph-2ccb67c9.zappy5.app/llms-full.txt
