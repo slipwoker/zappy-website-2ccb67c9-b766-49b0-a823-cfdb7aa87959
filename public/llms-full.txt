@@ -2,13 +2,13 @@
 
 A professional polygraph testing services business offering lie detection and truth verification services. The business operates in a specialized, trust-sensitive field that requires conveying credibility, professionalism, and confidentiality to potential clients.
 
-Source: https://infinity-polygraph-2ccb67c9.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את האמת עכשיו — Infinity Polygraph
 
-URL: https://infinity-polygraph-2ccb67c9.zappy5.app
+URL: https://example.com
 Description: בדיקות פוליגרף מקצועיות ואמינות עם תוצאות מדויקות. Infinity Polygraph מציעה שירות חסוי, מהיר ומוסמך לאנשים פרטיים ועסקים. קבע תור היום וגלה את האמת!
 
 גלה את האמת עכשיו — Infinity Polygraph
@@ -609,7 +609,7 @@ Infinity Polygraph מספקת שירותי בדיקת פוליגרף מקצוע�
 
 ## שירותי פוליגרף שמדברים בשבילך — Infinity Polygraph
 
-URL: https://infinity-polygraph-2ccb67c9.zappy5.app/services
+URL: https://example.com/services
 Description: ממחלוקות אישיות ועד בדיקת פוליגרף לעסקים — אנו מציעים מגוון שירותים מקצועיים מותאמים לכל צורך. בדיקות חסויות, מדויקות ומוסמכות. גלה את כל הפתרונות שלנו!
 
 שירותי פוליגרף שמדברים בשבילך — Infinity Polygraph
@@ -1239,7 +1239,7 @@ Infinity Polygraph
 
 ## המומחים שאתה סומך עליהם — Infinity Polygraph
 
-URL: https://infinity-polygraph-2ccb67c9.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את הצוות המוסמך מאחורי Infinity Polygraph — שנים של ניסיון בבדיקת פוליגרף מקצועית, מחויבות לסודיות מלאה ולתוצאות אמינות. אנחנו כאן כי האמת חשובה.
 
 המומחים שאתה סומך עליהם — Infinity Polygraph
@@ -1776,7 +1776,7 @@ Infinity Polygraph
 
 ## דבר איתנו — הצעד הראשון לאמת — Infinity Polygraph
 
-URL: https://infinity-polygraph-2ccb67c9.zappy5.app/contact
+URL: https://example.com/contact
 Description: רוצה לתאם בדיקת פוליגרף? צור קשר עם Infinity Polygraph עכשיו לייעוץ חסוי ומקצועי ללא עלות. נענה במהירות ונתאים את הפתרון הנכון לצרכיך. אל תחכה — פנה אלינו היום!
 
 דבר איתנו — הצעד הראשון לאמת — Infinity Polygraph
@@ -2393,7 +2393,7 @@ Infinity Polygraph
 
 ## מדיניות פרטיות
 
-URL: https://infinity-polygraph-2ccb67c9.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2660,7 +2660,7 @@ Infinity Polygraph ("החברה", "אנו", "שלנו") מחויבת להגן ע
 
 ## הצהרת נגישות
 
-URL: https://infinity-polygraph-2ccb67c9.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2936,7 +2936,7 @@ Infinity Polygraph מחויבת להנגיש את השירותים לכלל הצ
 
 ## תנאי שימוש
 
-URL: https://infinity-polygraph-2ccb67c9.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
